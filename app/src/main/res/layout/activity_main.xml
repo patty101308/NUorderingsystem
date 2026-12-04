@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -9,67 +10,67 @@
     android:padding="28dp">
 
     <ImageView
-        android:layout_width="160dp"
-        android:layout_height="160dp"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
         android:src="@drawable/nu_logo"
         android:scaleType="fitCenter"
         android:contentDescription="NU Logo"
-        android:layout_marginBottom="15dp" />
+        android:layout_marginBottom="15dp"/>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="NU ORDERING SYSTEM"
-        android:textSize="27sp"
+        android:textSize="32sp"
         android:textStyle="bold"
         android:textColor="#1A237E"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginBottom="12dp"/>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Welcome!"
-        android:textSize="23sp"
+        android:textSize="25sp"
         android:textStyle="bold"
         android:textColor="#333333"
-        android:layout_marginBottom="8dp" />
+        android:layout_marginBottom="8dp"/>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Please login to continue"
-        android:textSize="15sp"
+        android:textSize="20sp"
         android:textColor="#555555"
-        android:layout_marginBottom="30dp" />
+        android:layout_marginBottom="30dp"/>
 
     <EditText
         android:id="@+id/edtUsername"
         android:layout_width="match_parent"
-        android:layout_height="55dp"
+        android:layout_height="70dp"
         android:hint="Username"
         android:inputType="text"
         android:backgroundTint="#1A237E"
         android:padding="12dp"
-        android:layout_marginBottom="15dp" />
+        android:layout_marginBottom="15dp"/>
 
     <EditText
         android:id="@+id/edtPassword"
         android:layout_width="match_parent"
-        android:layout_height="55dp"
+        android:layout_height="70dp"
         android:hint="Password"
         android:inputType="textPassword"
         android:backgroundTint="#1A237E"
         android:padding="12dp"
-        android:layout_marginBottom="25dp" />
+        android:layout_marginBottom="25dp"/>
 
     <Button
         android:id="@+id/btnLogin"
         android:layout_width="match_parent"
         android:layout_height="55dp"
         android:text="LOGIN"
-        android:textSize="16sp"
+        android:textSize="25sp"
         android:textStyle="bold"
         android:textColor="#FFFFFF"
-        android:backgroundTint="#1A237E" />
+        android:backgroundTint="#0D2D63"/>
 
 </LinearLayout>

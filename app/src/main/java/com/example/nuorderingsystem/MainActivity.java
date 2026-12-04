@@ -40,12 +40,10 @@ public class MainActivity extends AppCompatActivity {
                         Toast.LENGTH_SHORT
                 ).show();
 
-
                 Intent intent = new Intent(
                         MainActivity.this,
                         DashboardActivity.class
                 );
-
 
                 intent.putExtra("username", username);
 
