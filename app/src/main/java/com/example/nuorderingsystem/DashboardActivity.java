@@ -35,6 +35,7 @@ public class DashboardActivity extends AppCompatActivity {
 
         txtWelcome.setText("Welcome, " + username + "!");
 
+
         btnShare.setOnClickListener(v -> {
 
             int selectedId =
@@ -54,24 +55,25 @@ public class DashboardActivity extends AppCompatActivity {
             RadioButton selectedFood =
                     findViewById(selectedId);
 
-            String food =
-                    selectedFood.getText().toString();
+            String order = selectedFood.getText().toString();
 
-            Intent share =
-                    new Intent(Intent.ACTION_SEND);
+            int separator = order.lastIndexOf("•");
 
-            share.setType("text/plain");
+            String food = order.substring(0, separator).trim();
+            String price = order.substring(separator + 1).trim();
 
-            share.putExtra(
-                    Intent.EXTRA_TEXT,
-                    "My order: " + food
+            Intent intent = new Intent(
+                    DashboardActivity.this,
+                    OrderSummaryActivity.class
             );
 
-            startActivity(
-                    Intent.createChooser(
-                            share,
-                            "Share Order"
-                    )
+            intent.putExtra("food", food);
+            intent.putExtra("price", price);
+            intent.putExtra("username", username);
+
+            startActivity(intent);
+        });
+
             );
         });
     }
